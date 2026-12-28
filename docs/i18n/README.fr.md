@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[Télécharger le kit de démarrage](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip)** · [▶ Vidéo en anglais · 58 s](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#film)
+**[Télécharger le kit de démarrage](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.8.0/academy-starter.zip)** · [▶ Vidéo en anglais · 58 s](https://matinsenpai.github.io/senpai-academy/?v=0.8.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#film)
 
 Décompressez le fichier ZIP. Les fichiers Markdown et votre agent suffisent pour commencer. Python est facultatif.
 
@@ -87,6 +87,8 @@ Python et Obsidian ne sont pas nécessaires pour commencer. Votre agent doit avo
 Vous hésitez sur le sujet à étudier ? Au début du parcours, vous pouvez essayer de courtes activités sans note ou comparer plusieurs façons d’atteindre votre objectif. Vous ne parlez de vos valeurs personnelles que si vous le souhaitez. Si votre choix est fait, passez directement au projet de cours.
 
 Le mentor pose une question à la fois. Dans le parcours bleu, le but est de préparer un rapport de ventes. La question en rose est facultative.
+
+[▶ Explorer les parcours animés](https://matinsenpai.github.io/senpai-academy/?v=0.8.0&lang=fr#paths)
 
 <picture>
   <source media="(max-width: 720px)" srcset="../../assets/python-paths/start.fr.mobile.svg">

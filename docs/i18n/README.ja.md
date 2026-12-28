@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[スターターキットをダウンロード](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip)** · [▶ 英語の動画を見る（58 秒）](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#film)
+**[スターターキットをダウンロード](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.8.0/academy-starter.zip)** · [▶ 英語の動画を見る（58 秒）](https://matinsenpai.github.io/senpai-academy/?v=0.8.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#film)
 
 ZIP ファイルを展開します。手元の AI エージェントと同梱の Markdown ファイルだけで始められます。Python のインストールは不要です。
 
@@ -95,6 +95,8 @@ Python のループのデバッグや、物理のグラフの読み取り、面�
 何を学ぶか迷っていたら、コースの最初に採点のない短い課題を試したり、目標に合う学び方を比べたりできます。自分の価値観について話すかどうかは自由です。すでに決めている場合は、そのままコース案に進めます。
 
 講師は一度に一つずつ質問します。青いルートの目標は売上報告書の作成です。ピンクの質問には答えなくてもかまいません。
+
+[▶ 学習ルートをアニメーションで見る](https://matinsenpai.github.io/senpai-academy/?v=0.8.0&lang=ja#paths)
 
 <picture>
   <source media="(max-width: 720px)" srcset="../../assets/python-paths/start.ja.mobile.svg">

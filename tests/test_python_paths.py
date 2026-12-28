@@ -1,6 +1,8 @@
 """Check both README layouts against the translated course and project examples."""
+import base64
 from html import escape
 from pathlib import Path
+import re
 import unittest
 from xml.etree import ElementTree
 
@@ -13,6 +15,21 @@ GUIDES.update({p.stem.split(".")[1]: p for p in (ROOT / "docs/i18n").glob("READM
 
 
 class GuideDiagrams(unittest.TestCase):
+    def test_self_contained_script_fonts(self):
+        used = set()
+        for lang in GUIDES:
+            with self.subTest(lang=lang):
+                name = python_paths.family(lang)
+                files = list(python_paths.TYPE.glob(name + "*.woff2"))
+                self.assertEqual(len(files), 2 if lang in ("ar", "fa") else 1)
+                used.update(files)
+                svg = python_paths.render(lang, mobile=True)
+                encoded = re.findall(r'data:font/woff2;base64,([^"]+)', svg)
+                faces = {base64.b64decode(item, validate=True) for item in encoded}
+                self.assertEqual(faces, {path.read_bytes() for path in files})
+                self.assertTrue(all(face.startswith(b"wOF2") for face in faces))
+        self.assertEqual(used, set(python_paths.TYPE.glob("*.woff2")))
+
     def test_shortcuts_visible_before_faq(self):
         for lang, path in GUIDES.items():
             with self.subTest(lang=lang):

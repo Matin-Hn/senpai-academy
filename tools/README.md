@@ -100,11 +100,11 @@ It checks local resources, no dynamic execution or network calls, reversible con
 
 ## Build the Markdown starter
 
-Run `python3 tools/build_starter.py /path/to/academy-starter.zip` from the full checkout. The command accepts a new file only, packages an explicit set of teaching files and validates the result with the installer's checks. For an unpublished preview add `--link-tag v0.7.1` to keep optional external links on the last published release. Build again without that override for publication. Test the extracted folder as a new workspace.
+Run `python3 tools/build_starter.py /path/to/academy-starter.zip` from the full checkout. The command accepts a new file only, packages an explicit set of teaching files and validates the result with the installer's checks. For an unpublished preview add `--link-tag v0.8.0` to keep optional external links on the last published release. Build again without that override for publication. Test the extracted folder as a new workspace.
 
 ### README diagrams
 
-Edit `tools/course_start.json` for the opening conversation or `tools/python_paths.json` for the three projects. Run `python3 -B tools/python_paths.py` from the repository root to rebuild both layouts in `assets/python-paths/`. Keep the matching README image descriptions in sync. Check the longest lines at desktop and phone widths, including Arabic and Persian.
+Edit `tools/course_start.json` for the opening conversation or `tools/python_paths.json` for the three projects. For text changes, [refresh the font subsets](../assets/python-paths/type/README.md) to cover the new characters. Run `python3 -B tools/python_paths.py` from the repository root to rebuild both layouts in `assets/python-paths/`. Keep the matching README image descriptions in sync. Check the longest lines at desktop and phone widths, including Arabic and Persian.
 
 ### Learning trials
 

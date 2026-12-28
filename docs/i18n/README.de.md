@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[Startpaket herunterladen](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip)** · [▶ Video auf Englisch · 58 Sek.](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#film)
+**[Startpaket herunterladen](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.8.0/academy-starter.zip)** · [▶ Video auf Englisch · 58 Sek.](https://matinsenpai.github.io/senpai-academy/?v=0.8.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#film)
 
 Entpacke die ZIP-Datei. Zum Lernen reichen die Markdown-Dateien und dein KI-Agent. Python ist optional.
 
@@ -87,6 +87,8 @@ Du brauchst weder Python noch Obsidian, um anzufangen. Dein Agent benötigt eige
 Du weißt noch nicht, was du lernen möchtest? Zu Kursbeginn kannst du kurze Aufgaben ohne Bewertung ausprobieren oder verschiedene Wege zu deinem Ziel vergleichen. Über persönliche Werte sprichst du nur, wenn du möchtest. Steht deine Wahl fest, geht es direkt zum Kursentwurf.
 
 Der Tutor stellt jeweils eine Frage. Im blauen Beispiel geht es um einen Umsatzbericht. Die Frage im rosa Feld ist freiwillig.
+
+[▶ Lernwege als Animation ansehen](https://matinsenpai.github.io/senpai-academy/?v=0.8.0&lang=de#paths)
 
 <picture>
   <source media="(max-width: 720px)" srcset="../../assets/python-paths/start.de.mobile.svg">

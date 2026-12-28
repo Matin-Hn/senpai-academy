@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[下载入门包](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip)** · [▶ 英文视频 · 58 秒](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#film)
+**[下载入门包](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.8.0/academy-starter.zip)** · [▶ 英文视频 · 58 秒](https://matinsenpai.github.io/senpai-academy/?v=0.8.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#film)
 
 解压 ZIP 文件。只要有自己的 AI 助手和包里的 Markdown 文件，就能开始学习，无需安装 Python。
 
@@ -95,6 +95,8 @@ cd senpai-academy
 还没想好学什么？课程开始时，你可以试几项不打分的小活动，也可以比较实现目标的不同途径。是否谈论个人价值观由你决定。如果已经选好了，可以直接查看课程草案。
 
 导师每次只问一个问题。蓝色路线的目标是做销售报表。粉色问题可以跳过。
+
+[▶ 观看学习路线动画](https://matinsenpai.github.io/senpai-academy/?v=0.8.0&lang=zh-CN#paths)
 
 <picture>
   <source media="(max-width: 720px)" srcset="../../assets/python-paths/start.zh-CN.mobile.svg">

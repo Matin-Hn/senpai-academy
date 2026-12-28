@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[Baixar o pacote inicial](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip)** · [▶ Vídeo em inglês · 58 s](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#film)
+**[Baixar o pacote inicial](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.8.0/academy-starter.zip)** · [▶ Vídeo em inglês · 58 s](https://matinsenpai.github.io/senpai-academy/?v=0.8.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#film)
 
 Descompacte o ZIP. Para começar, bastam os arquivos Markdown e seu agente de IA. O Python é opcional.
 
@@ -95,6 +95,8 @@ Se você está começando, peça “Mostre um exemplo curto e depois me deixe te
 Ainda não sabe o que aprender? No início do curso, você pode experimentar atividades curtas sem nota ou comparar caminhos para alcançar seu objetivo. Você decide se quer conversar sobre seus valores pessoais. Se já fez sua escolha, pode ir direto à proposta do curso.
 
 O tutor faz uma pergunta de cada vez. No caminho azul, o objetivo é preparar um relatório de vendas. A pergunta em rosa é opcional.
+
+[▶ Explore os caminhos animados](https://matinsenpai.github.io/senpai-academy/?v=0.8.0&lang=pt-BR#paths)
 
 <picture>
   <source media="(max-width: 720px)" srcset="../../assets/python-paths/start.pt-BR.mobile.svg">

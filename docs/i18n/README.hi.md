@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[शुरुआती पैकेज डाउनलोड करें](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip)** · [▶ अंग्रेज़ी वीडियो · 58 सेकंड](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#film)
+**[शुरुआती पैकेज डाउनलोड करें](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.8.0/academy-starter.zip)** · [▶ अंग्रेज़ी वीडियो · 58 सेकंड](https://matinsenpai.github.io/senpai-academy/?v=0.8.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#film)
 
 ZIP फ़ाइल खोलकर उसकी सामग्री एक फ़ोल्डर में निकालें। शुरुआत के लिए आपका AI एजेंट और Markdown फ़ाइलें काफ़ी हैं। Python इंस्टॉल करना ज़रूरी नहीं है।
 
@@ -95,6 +95,8 @@ AGENTS.md पढ़ो। मुझे प्रतिशत में छूट
 अभी तय नहीं है कि क्या सीखें? कोर्स की शुरुआत में आप बिना अंकों वाली छोटी गतिविधियाँ आज़मा सकते हैं या अपने लक्ष्य तक पहुँचने के अलग-अलग रास्तों की तुलना कर सकते हैं। निजी मूल्यों पर चर्चा करना आपकी मर्ज़ी है। अगर आपने फैसला कर लिया है, तो सीधे कोर्स की रूपरेखा पर जाएँ।
 
 शिक्षक एक बार में एक ही सवाल पूछता है। नीले रास्ते में लक्ष्य बिक्री की रिपोर्ट बनाना है। गुलाबी सवाल वैकल्पिक है।
+
+[▶ एनिमेशन में सीखने के रास्ते देखें](https://matinsenpai.github.io/senpai-academy/?v=0.8.0&lang=hi#paths)
 
 <picture>
   <source media="(max-width: 720px)" srcset="../../assets/python-paths/start.hi.mobile.svg">

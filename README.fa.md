@@ -18,7 +18,7 @@
 </p>
 
 <p align="center" dir="rtl">
-  <a href="#start"><strong>شروع یادگیری</strong></a> · <a href="#uses">انتخاب موضوع</a> · <a href="#lesson">تمرین همین‌جا</a> · <a id="watch" href="https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#film">▶ ویدئوی فارسی (۵۸ ثانیه)</a> · <a href="#course">شروع دوره</a> · <a href="#shortcuts">میان‌برها</a> · <a href="#notebook">ادامهٔ درس</a> · <a href="#faq">سؤال‌های متداول</a>
+  <a href="#start"><strong>شروع یادگیری</strong></a> · <a href="#uses">انتخاب موضوع</a> · <a href="#lesson">تمرین همین‌جا</a> · <a id="watch" href="https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#film">▶ ویدئوی فارسی (۵۸ ثانیه)</a> · <a href="#course">شروع دوره</a> · <a href="#shortcuts">میان‌برها</a> · <a href="#notebook">ادامهٔ درس</a> · <a href="#faq">سؤال‌های متداول</a>
 </p>
 
 <a href="#start">
@@ -32,7 +32,7 @@
 
 ## اولین درس رو چطور شروع کنم؟
 
-۱. **[بستهٔ شروع رو دانلود کن](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip)** و از حالت فشرده دربیار. همین فایل‌های Markdown برای درس خوندن کافیه. برای ابزارهای اختیاری و مثال‌ها، دستور Git پایین رو ببین.
+۱. **[بستهٔ شروع رو دانلود کن](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.8.0/academy-starter.zip)** و از حالت فشرده دربیار. همین فایل‌های Markdown برای درس خوندن کافیه. برای ابزارهای اختیاری و مثال‌ها، دستور Git پایین رو ببین.
 
 ۲. **یکی از ایجنت‌هات رو انتخاب کن.** پوشه‌ای که فایل [AGENTS.md](AGENTS.md) توشه رو توی ایجنت باز کن. اگه از ترمینال استفاده می‌کنی، ایجنت رو از داخل همون پوشه اجرا کن. [راهنمای هر ایجنت](adapters/README.md)
 
@@ -88,7 +88,7 @@ cd senpai-academy
 | **تدوین ویدئو** | «نسخهٔ اولیهٔ ویدئوم ۴۵ ثانیه‌ست. باید به ۳۰ ثانیه برسه. قبل از پیشنهادت ازم بخواه دلیل هر کاتی که می‌زنم رو بگم.» |
 | **مهارت‌های ارتباطی** | «هم‌تیمی من باش که کار رو دیر تحویل داده. بذار بدون مقصر پیدا کردن بفهمم چی شده و روی قدم بعدی توافق کنیم.» |
 
-**موضوعت اینجا نیست؟** بگو «می‌خوام … یاد بگیرم تا بتونم … . امروز … دقیقه وقت دارم.» حتی اگه بین دو مسیر شک داری، از مدرس بخواه باهات مقایسه‌شون کنه. [ایده‌های بیشتر](teaching/SUBJECTS.md) · [پیام‌های آماده](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#prompts)
+**موضوعت اینجا نیست؟** بگو «می‌خوام … یاد بگیرم تا بتونم … . امروز … دقیقه وقت دارم.» حتی اگه بین دو مسیر شک داری، از مدرس بخواه باهات مقایسه‌شون کنه. [ایده‌های بیشتر](teaching/SUBJECTS.md) · [پیام‌های آماده](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#prompts)
 
 <a id="lesson"></a>
 
@@ -121,7 +121,7 @@ cd senpai-academy
 
 </details>
 
-این صفحه چیزی ذخیره نمی‌کنه. [نسخهٔ تعاملی تمرین](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#demo) رو ببین یا از ایجنتت بخواه با همین روش موضوع خودت رو تمرین کنین.
+این صفحه چیزی ذخیره نمی‌کنه. [نسخهٔ تعاملی تمرین](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#demo) رو ببین یا از ایجنتت بخواه با همین روش موضوع خودت رو تمرین کنین.
 
 <a id="course"></a>
 
@@ -130,6 +130,8 @@ cd senpai-academy
 هنوز نمی‌دونی چی یاد بگیری؟ همین رو بگو. اول دوره می‌تونی چند فعالیت کوتاه و بدون نمره رو امتحان کنی و ببینی دوست داری کدوم رو ادامه بدی. اگه بین چند مسیر مرددی، مدرس کمکت می‌کنه با توجه به هدفت مقایسه‌شون کنی. بحث دربارهٔ ارزش‌ها و زندگی شخصی فقط با خواست خودته. اگه تصمیمت رو گرفتی، مستقیم می‌ری سراغ طرح دوره.
 
 مدرس هر بار فقط یه سؤال می‌پرسه. توی مسیر آبی، دانشجو می‌خواد گزارش فروش بسازه. سؤال صورتی رو فقط اگه بخوای با هم بررسی می‌کنین.
+
+[▶ مسیرها رو با انیمیشن ببین](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#paths)
 
 <picture>
   <source media="(max-width: 720px)" srcset="assets/python-paths/start.fa.mobile.svg">
@@ -289,7 +291,7 @@ cd senpai-academy
 
 ## راهنمای پروژه
 
-[راهنمای فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#start) · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-v4-fa.mp4">دانلود ویدئوی فارسی (1080p)</a> · [تغییرات](CHANGELOG.md) · [مهارت‌های تدریس](skills/README.md) · [پروتکل](SPEC.md) · [امنیت](SECURITY.md)
+[راهنمای فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#start) · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-v4-fa.mp4">دانلود ویدئوی فارسی (1080p)</a> · [تغییرات](CHANGELOG.md) · [مهارت‌های تدریس](skills/README.md) · [پروتکل](SPEC.md) · [امنیت](SECURITY.md)
 
 برای درس خوندن Markdown کافیه. [ابزارهای اختیاری پایتون](tools/README.md) برای [مدیریت وضعیت دوره](tools/STATE.md) و [گزارش پیشرفت](tools/TRANSFER.md) هم در دسترسن. [۲۷۴ سناریوی تدریس](tests/cases/README.md) · [تست‌های پذیرش](tests/acceptance.md) · [بررسی خودکار پروژه](.github/workflows/ci.yml)
 

@@ -1,12 +1,15 @@
 """Rebuild the localized Python diagrams for the README guides with Python 3.9+."""
 
+import base64
 import json
+from functools import lru_cache
 from html import escape
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "assets" / "python-paths"
+TYPE = OUT / "type"
 LABELS = json.loads(Path(__file__).with_suffix(".json").read_text(encoding="utf-8"))
 START = json.loads(Path(__file__).with_name("course_start.json").read_text(encoding="utf-8"))
 INK = "#151a25"
@@ -28,6 +31,8 @@ ART = """
     <path d="M-19 2 41 0-10 12-30 23Z" fill="#a92822"/>
     <path d="M-19 2 41 0-12-3Z" fill="#fffdf5" stroke-width="1.6"/>
   </g>
+"""
+PROJECT_ART = """
   <g id="chart" class="sketch">
     <path d="M-79 44H83" stroke-width="4"/>
     <path fill="#fffdf5" d="M-67 44V16h23v28m14 0V2h23v42m14 0v-31h23v31m14 0v-62h23v62Z"/>
@@ -56,12 +61,34 @@ ART = """
     <path fill="#ffc946" d="M-73 44-62-4q1-5 7-5h126q7 0 6 7L65 39q-1 5-7 5Z"/>
     <path d="M-43 9h33M-45 19h19" stroke-width="4"/>
   </g>
+"""
+STYLE = """
 </defs>
 <style>
-  text { font-family: Arial, Tahoma, sans-serif; fill: #151a25 }
+  text { font-family: SenPai, sans-serif; fill: #151a25 }
   .sketch, .line { fill: none; stroke: #151a25; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round }
 </style>
 """
+
+
+def family(lang):
+    return {"fa": "arabic", "ar": "arabic", "ja": "notosansjp", "ko": "notosanskr",
+            "zh-CN": "notosanssc", "hi": "notosansdevanagari"}.get(lang, "manrope")
+
+
+@lru_cache(maxsize=None)
+def fonts(name):
+    # SVG images in GitHub READMEs cannot load external font files.
+    faces = [("", "450 800" if name == "manrope" else "500")]
+    if name == "arabic":
+        faces = [("-400", "400"), ("-700", "700")]
+    rules = []
+    for suffix, weights in faces:
+        raw = (TYPE / f"{name}{suffix}.woff2").read_bytes()
+        data = base64.b64encode(raw).decode("ascii")
+        rules.append(f'@font-face{{font-family:SenPai;font-weight:{weights};'
+                     f'src:url("data:font/woff2;base64,{data}") format("woff2")}}')
+    return "\n".join(rules)
 
 
 def draw_start(svg, labels, mobile, rtl, text, box, art):
@@ -175,7 +202,8 @@ def render(lang, mobile, opening=False):
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="title description" xml:lang="{lang}">',
         f'<title id="title">{escape(title)}</title><desc id="description">{escape(desc)}</desc>',
-        ART,
+        ART, "" if opening else PROJECT_ART,
+        STYLE.replace("<style>", "<style>\n" + fonts(family(lang))),
         '<rect width="100%" height="100%" rx="24" fill="#fff8eb"/>',
         '<rect width="100%" height="100%" rx="24" fill="url(#grid)"/>',
     ]

@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[تنزيل حزمة البداية](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip)** · [▶ الفيديو بالإنجليزية · ٥٨ ثانية](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#film)
+**[تنزيل حزمة البداية](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.8.0/academy-starter.zip)** · [▶ الفيديو بالإنجليزية · ٥٨ ثانية](https://matinsenpai.github.io/senpai-academy/?v=0.8.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#film)
 
 فك ضغط الحزمة. ملفات Markdown تكفي للبدء دون تثبيت بايثون أو إنشاء حساب في الأكاديمية. ستحتاج إلى مساعدك الخاص.
 
@@ -87,6 +87,8 @@ cd senpai-academy
 إذا كنت محتارًا في اختيار ما تتعلّمه، يمكنك في بداية الدورة تجربة أنشطة قصيرة بلا درجات أو مقارنة مسارات تناسب هدفك. الحديث عن قيمك وحياتك الشخصية اختياري. وإذا حسمت اختيارك، يمكنك الانتقال مباشرةً إلى خطة الدورة.
 
 يطرح المدرّس سؤالًا واحدًا في كل مرة. في المسار الأزرق يريد المتعلّم إعداد تقرير مبيعات. السؤال باللون الوردي اختياري.
+
+[▶ استكشف المسارات المتحركة](https://matinsenpai.github.io/senpai-academy/?v=0.8.0&lang=ar#paths)
 
 <picture>
   <source media="(max-width: 720px)" srcset="../../assets/python-paths/start.ar.mobile.svg">

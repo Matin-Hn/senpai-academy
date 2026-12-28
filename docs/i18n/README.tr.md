@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[Başlangıç paketini indir](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip)** · [▶ İngilizce video · 58 sn](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#film)
+**[Başlangıç paketini indir](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.8.0/academy-starter.zip)** · [▶ İngilizce video · 58 sn](https://matinsenpai.github.io/senpai-academy/?v=0.8.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#film)
 
 ZIP dosyasını çıkar. Başlamak için Markdown dosyaları ve kendi asistanın yeterli. Python kurman gerekmiyor.
 
@@ -87,6 +87,8 @@ Başlamak için Python veya Obsidian kurman gerekmez. Ajanının kendi model eri
 Ne öğreneceğine henüz karar vermedin mi? Kursun başında not verilmeyen kısa etkinlikler deneyebilir veya hedefine ulaşmanın farklı yollarını karşılaştırabilirsin. Kişisel değerlerini yalnızca istersen konuşursun. Kararını verdiysen doğrudan kurs taslağına geçebilirsin.
 
 Eğitmen her seferinde tek bir soru sorar. Mavi yolda amaç satış raporu hazırlamak. Pembe soruyu istersen atlayabilirsin.
+
+[▶ Hareketli öğrenme yollarını keşfet](https://matinsenpai.github.io/senpai-academy/?v=0.8.0&lang=tr#paths)
 
 <picture>
   <source media="(max-width: 720px)" srcset="../../assets/python-paths/start.tr.mobile.svg">

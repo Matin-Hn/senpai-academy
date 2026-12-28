@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[시작 패키지 다운로드](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip)** · [▶ 영어 영상 보기 · 58초](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#film)
+**[시작 패키지 다운로드](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.8.0/academy-starter.zip)** · [▶ 영어 영상 보기 · 58초](https://matinsenpai.github.io/senpai-academy/?v=0.8.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.8.0#film)
 
 ZIP 파일의 압축을 풀어 주세요. 평소 쓰는 AI 에이전트와 패키지 안의 Markdown 파일만 있으면 Python을 설치하지 않아도 시작할 수 있어요.
 
@@ -95,6 +95,8 @@ Python이나 Obsidian을 설치하지 않아도 시작할 수 있습니다. 에�
 무엇을 배울지 고민이라면 과정 초반에 채점 없는 짧은 활동을 해 보거나 목표에 이르는 여러 방법을 비교할 수 있어요. 개인적인 가치관은 원할 때만 이야기해요. 이미 결정했다면 바로 과정 제안을 받아 보세요.
 
 튜터는 한 번에 한 가지씩 물어요. 파란색 경로의 목표는 매출 보고서 작성이에요. 분홍색 질문은 건너뛰어도 돼요.
+
+[▶ 애니메이션으로 학습 경로 보기](https://matinsenpai.github.io/senpai-academy/?v=0.8.0&lang=ko#paths)
 
 <picture>
   <source media="(max-width: 720px)" srcset="../../assets/python-paths/start.ko.mobile.svg">
