@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="#start"><strong>Get started</strong></a> · <a href="#uses">Pick a subject</a> · <a href="#lesson">Try a lesson here</a> · <a id="watch" href="https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film">▶ Watch the 58s film</a> · <a href="#notebook">Resume</a> · <a href="#faq">FAQ</a>
+  <a href="#start"><strong>Get started</strong></a> · <a href="#uses">Pick a subject</a> · <a href="#lesson">Try a lesson here</a> · <a id="watch" href="https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film">▶ Watch the 58s film</a> · <a href="#course">Course map</a> · <a href="#shortcuts">Shortcuts</a> · <a href="#notebook">Resume</a> · <a href="#faq">FAQ</a>
 </p>
 
 <a href="#start">
@@ -125,18 +125,23 @@ The page saves nothing. [Try the interactive version](https://matinsenpai.github
 
 ## From a first question to a full course
 
-“I want to learn Python.” A useful next question is **“What do you want to make with it?”** The answer changes the course.
+Unsure what to learn? Say so. At the start of a course you can try a few short, ungraded activities and see which one you want to keep doing. If you have a goal, the tutor can help you compare ways to get there. Personal reflection is optional. Already decided? Skip straight to the course brief.
 
-```mermaid
-flowchart TD
-    Q{"Python for what?"} --> D["Data analysis"]
-    Q --> B["Backend"]
-    Q --> A["Automation"]
-    D --> D1["Plot a trend"]
-    B --> B1["Test an API"]
-    A --> A1["Sort photos"]
-    style Q fill:#be2017,stroke:#090909,color:#fff
-```
+The tutor asks one question at a time. In the blue example, the goal is a sales report. The pink question is optional.
+
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/python-paths/start.en.mobile.svg">
+  <img src="assets/python-paths/start.en.svg" width="100%" alt="Where do you start? I’m still exploring Arrange photos or tell a story. Which would you try again? · I want to learn Python What would you use it for? My weekly sales report. · I’ve already decided Skip the questions. Go straight to the brief. · Why Python? How do you make the report now? I copy the figures by hand. A spreadsheet could be quicker. Would you also like to learn to code? Yes, I’d like to write my own script. · Only if you want to If the report took just a minute, would you still want to learn Python? · You choose Keep your path or choose another. · Approve the brief Chat or save? Optional placement Roadmap &amp; lesson">
+</picture>
+
+### What would you like to build with Python?
+
+The same starting point leads to different exercises and projects. Here are three examples.
+
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/python-paths/en.mobile.svg">
+  <img src="assets/python-paths/en.svg" width="100%" alt="Python · Data analysis — Read a sales CSV — Group sales by month — Chart monthly sales · Backend — Return one book by ID — Handle a missing book — Test a book lookup API · Automation — Parse sample filenames — Extract the dates — Preview a photo archive">
+</picture>
 
 For a single question, jump straight in. For a course, first agree on the goal, time and final task. Approve the [course brief](skills/plan/SKILL.md) before the roadmap. Then the tutor asks separately before creating an Academy course folder, maintaining linked study notes, or using and installing Obsidian. A coding-project path is a separate permission. Decline any of these and continue with chat or plain Markdown. Check your level gradually, ask for a full assessment or skip placement. See the whole route up front, with the next chapter shaped by your work.
 
@@ -165,9 +170,27 @@ You can change pace, depth, language and teaching style separately. The tutor as
 | “I think you graded that wrong.” | The tutor [checks the question, your work and the criterion](teaching/QUALITY.md), explains any mistake and asks before correcting saved records. |
 | “Could I do this without a hint?” | You get a [fresh problem](teaching/TRANSFER.md). After a break you can check what you remember before a recap. |
 
-One agent can cover [all teaching roles](teaching/ROLES.md). Involving another agent requires your permission. [Explore a sample lesson](examples/README.md) · [See the full menu](teaching/ROUTE.md#menu)
+One agent can cover [all teaching roles](teaching/ROLES.md). Involving another agent requires your permission. [Explore a sample lesson](examples/README.md)
 
 Ask “What did I do on my own? Where did I need help? What comes next?” In this [sample progress report](examples/obsidian/Courses/design/Overview.md), the learner grouped information on a poster independently. The next test is a phone layout with a longer title.
+
+<a id="shortcuts"></a>
+
+## Two optional chat shortcuts · v0.8.0
+
+Ask in your own words or send one of these messages in a course. Both views use the latest information available in the conversation or approved records.
+
+- `:progress` · “What can I do on my own?” See completed steps, where you needed help and what to try next.
+- `:roadmap` · “Where am I in the course?” See the current chapter, what you finished, what you deferred and what comes next.
+
+For example, `●●○` means two of three agreed steps are complete. The tutor shows which work needed help separately. Ask for the roadmap again after an agreed change to see the new order. For example, a postponed chapter remains open even if you have moved on.
+
+> ✓ 1. Lines · Done<br>
+> ↷ 2. Shapes · Deferred<br>
+> ▶ 3. Shadows · Current<br>
+> ○ 4. Composition · Ahead
+
+You can also ask for plain text. [See a sample course](examples/obsidian/Courses/design/Overview.md)
 
 <a id="notebook"></a>
 
@@ -241,21 +264,21 @@ Ask “What can I do independently now?” or request a progress chart. Complete
 <details>
 <summary>Do I need to memorize commands?</summary>
 
-Use ordinary language. If your host passes them through, try `/academy` for the menu, `/roadmap` for a plan, `/practice` for an exercise or `/progress` for a check-in. [All shortcuts](teaching/ROUTE.md#menu)
+No. Say “Give me a practice problem”, “Explain that another way” or “Let's pause here.” Two optional shortcuts show where you are in a course. [See both shortcuts](#shortcuts)
 
 </details>
 
 <details>
 <summary>Can I trust every answer or grade?</summary>
 
-Models can make mistakes. Ask for the source, the exact criterion and a counterexample. Challenge a decision with `/challenge` or in your own words. Verify important claims independently. Any certificate is personal and unofficial.
+Models can make mistakes. Ask for the source, the exact criterion and a counterexample. If a judgment seems wrong, say “Please check my answer again against the original question.” Verify important claims independently. Any certificate is personal and unofficial.
 
 </details>
 
 <details>
 <summary>How do I keep the Academy up to date?</summary>
 
-Ask “Check for an Academy update” or use `/update`. You can opt into a weekly reminder during a visit. Each installation needs separate approval and goes into a new folder. Your old copy and course notes stay where they are. [Updates and rollback](UPDATES.md)
+Ask “Is there a newer version of the Academy?” You can opt into a weekly reminder during a visit. Each installation needs separate approval and goes into a new folder. Your old copy and course notes stay where they are. [Updates and rollback](UPDATES.md)
 
 </details>
 

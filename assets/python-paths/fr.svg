@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="596" viewBox="0 0 1080 596" role="img" aria-labelledby="title description" xml:lang="fr">
+<title id="title">Python · Analyse de données / Backend / Automatisation</title><desc id="description">Analyse de données — Lire un CSV de ventes — Faire le total par mois — Courbe des ventes · Backend — Trouver un livre par ID — Gérer les livres absents — Tester une API de livres · Automatisation — Lire des noms de fichiers — Extraire les dates — Aperçu des dossiers photo</desc>
+
+<defs>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="4" r="1.1" fill="#dccfb9"/>
+  </pattern>
+  <g id="spark" fill="#ef432d"><path d="M0-15Q0 0 11 0Q0 0 0 15Q0 0-11 0Q0 0 0-15"/></g>
+  <g id="plane" stroke-width="2.8" stroke-linejoin="round">
+    <path d="M-39-21 41 0-30 23-19 2Z" fill="#ef432d"/>
+    <path d="M-19 2 41 0-10 12-30 23Z" fill="#a92822"/>
+    <path d="M-19 2 41 0-12-3Z" fill="#fffdf5" stroke-width="1.6"/>
+  </g>
+  <g id="chart" class="sketch">
+    <path d="M-79 44H83" stroke-width="4"/>
+    <path fill="#fffdf5" d="M-67 44V16h23v28m14 0V2h23v42m14 0v-31h23v31m14 0v-62h23v62Z"/>
+    <path fill="#ffb02e" d="M-30 44V2h23v42zm74 0v-62h23v62z"/>
+    <path d="M-68-2-20-24 14-9 68-47m-26 5 26-5-9 24" stroke-width="5"/>
+    <circle cx="-20" cy="-24" r="6" fill="#ff6447"/><circle cx="14" cy="-9" r="6" fill="#ff6447"/>
+    <path d="M-53 34v-9M-16 34V13M21 34v-9M57 34V-8" stroke-width="2"/>
+  </g>
+  <g id="server" class="sketch">
+    <rect x="-85" y="-39" width="103" height="78" rx="8" fill="#fffdf5"/>
+    <path d="M-84-19H17M-46-1l-12 11 12 11m24-22 12 11-12 11m-8-25-10 29"/>
+    <path d="M-73-29h1m8 0h1m8 0h1" stroke-width="5"/>
+    <path d="M19-8h16l-6-6m6 27H19l6 6" stroke="#151a25"/>
+    <g fill="#4a8fdb">
+      <rect x="42" y="-35" width="52" height="31" rx="6"/>
+      <rect x="42" y="6" width="52" height="31" rx="6"/>
+    </g>
+    <circle cx="55" cy="-19" r="5" fill="#b9ffd9"/><circle cx="55" cy="21" r="5" fill="#b9ffd9"/>
+    <path d="M70-19h12M70 21h12"/>
+  </g>
+  <g id="photos" class="sketch">
+    <path fill="#25ad89" d="M-73 37v-59q0-7 7-7h38l12 11h81q8 0 8 8v47Z"/>
+    <g transform="rotate(-12)"><path fill="#fffdf5" d="M-50-47H8v65h-58Z"/><path fill="#86c5ff" d="M-42-38H0V0h-42Z"/></g>
+    <g transform="rotate(10)"><path fill="#fffdf5" d="M-8-48h69v69H-8Z"/><path fill="#fcb7a5" d="M0-40h53V1H0Z"/>
+    <circle cx="13" cy="-28" r="6" fill="#ffdf61" stroke-width="2"/><path d="M0-6l14-10 8 6 14-17L53-7V1H0Z" fill="#27ae85" stroke-width="2"/></g>
+    <path fill="#ffc946" d="M-73 44-62-4q1-5 7-5h126q7 0 6 7L65 39q-1 5-7 5Z"/>
+    <path d="M-43 9h33M-45 19h19" stroke-width="4"/>
+  </g>
+</defs>
+<style>
+  text { font-family: Arial, Tahoma, sans-serif; fill: #151a25 }
+  .sketch, .line { fill: none; stroke: #151a25; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round }
+</style>
+
+<rect width="100%" height="100%" rx="24" fill="#fff8eb"/>
+<rect width="100%" height="100%" rx="24" fill="url(#grid)"/>
+<path class="line" d="M540 76V137M194 137V117Q194 104 207 104H873Q886 104 886 117V137"/>
+<path d="M185 128h18l-9 12Zm346 0h18l-9 12Zm346 0h18l-9 12Z" fill="#151a25"/>
+<path class="line" stroke-dasharray="5 8" d="M723 51Q823 93 841 45C856 2 798 31 846 56Q896 80 950 49"/>
+<use href="#spark" transform="translate(102 52) scale(1.2) rotate(0)"/>
+<use href="#spark" transform="translate(126 40) scale(0.55) rotate(0)"/>
+<use href="#spark" transform="translate(377 71) scale(0.8) rotate(0)"/>
+<use href="#spark" transform="translate(655 26) scale(0.65) rotate(0)"/>
+<rect x="437" y="23" width="214" height="62" rx="31" fill="#151a25" stroke="#151a25" stroke-width="0"/>
+<rect x="432" y="18" width="214" height="62" rx="31" fill="#fffdf6" stroke="#151a25" stroke-width="3"/>
+<g transform="translate(475 49)" class="sketch"><path d="M-13-6l-7 7 7 7M13-6l7 7-7 7M4-13-4 13" stroke-width="5"/></g>
+<text direction="ltr" x="564" y="60" text-anchor="middle" font-size="34" font-weight="800">Python</text>
+<g stroke="#151a25">
+<use href="#plane" transform="translate(990 46) scale(1.15) rotate(-16)"/>
+</g>
+<g transform="translate(30 145)">
+<rect x="5" y="6" width="324" height="426" rx="18" fill="#151a25" stroke="#151a25" stroke-width="0"/>
+<rect x="0" y="0" width="324" height="426" rx="18" fill="#fffefa" stroke="#151a25" stroke-width="3"/>
+<path d="M0 159V18Q0 0 18 0H306Q324 0 324 18V159Z" fill="#ffcb4b" stroke="#151a25" stroke-width="3"/>
+<use href="#chart" transform="translate(162 65) scale(0.94) rotate(0)"/>
+<text direction="ltr" x="162" y="141" text-anchor="middle" font-size="26" font-weight="800">Analyse de données</text>
+<use href="#spark" transform="translate(49 42) scale(0.76) rotate(0)"/>
+<use href="#spark" transform="translate(273 94) scale(0.55) rotate(0)"/>
+<path class="line" d="M33 199V255"/>
+<circle cx="33" cy="199" r="14" fill="#fff3c9" stroke="#151a25" stroke-width="2"/>
+<text direction="ltr" x="33" y="205" text-anchor="middle" font-size="17" font-weight="700">1</text>
+<text direction="ltr" x="59" y="206" text-anchor="start" font-size="19" font-weight="500">Lire un CSV de ventes</text>
+<circle cx="33" cy="255" r="14" fill="#fff3c9" stroke="#151a25" stroke-width="2"/>
+<text direction="ltr" x="33" y="261" text-anchor="middle" font-size="17" font-weight="700">2</text>
+<text direction="ltr" x="59" y="262" text-anchor="start" font-size="19" font-weight="500">Faire le total par mois</text>
+<rect x="13" y="300" width="298" height="112" rx="13" fill="#fff3c9" stroke="#151a25" stroke-width="0"/>
+<text direction="ltr" x="162" y="338" text-anchor="middle" font-size="17" font-weight="600">Projet</text>
+<text direction="ltr" x="162" y="380" text-anchor="middle" font-size="20" font-weight="750">Courbe des ventes</text>
+</g>
+<g transform="translate(376 145)">
+<rect x="5" y="6" width="324" height="426" rx="18" fill="#151a25" stroke="#151a25" stroke-width="0"/>
+<rect x="0" y="0" width="324" height="426" rx="18" fill="#fffefa" stroke="#151a25" stroke-width="3"/>
+<path d="M0 159V18Q0 0 18 0H306Q324 0 324 18V159Z" fill="#86c5ff" stroke="#151a25" stroke-width="3"/>
+<use href="#server" transform="translate(162 65) scale(0.94) rotate(0)"/>
+<text direction="ltr" x="162" y="141" text-anchor="middle" font-size="26" font-weight="800">Backend</text>
+<use href="#spark" transform="translate(49 42) scale(0.76) rotate(0)"/>
+<use href="#spark" transform="translate(273 94) scale(0.55) rotate(0)"/>
+<path class="line" d="M33 199V255"/>
+<circle cx="33" cy="199" r="14" fill="#e0f1ff" stroke="#151a25" stroke-width="2"/>
+<text direction="ltr" x="33" y="205" text-anchor="middle" font-size="17" font-weight="700">1</text>
+<text direction="ltr" x="59" y="206" text-anchor="start" font-size="19" font-weight="500">Trouver un livre par ID</text>
+<circle cx="33" cy="255" r="14" fill="#e0f1ff" stroke="#151a25" stroke-width="2"/>
+<text direction="ltr" x="33" y="261" text-anchor="middle" font-size="17" font-weight="700">2</text>
+<text direction="ltr" x="59" y="262" text-anchor="start" font-size="19" font-weight="500">Gérer les livres absents</text>
+<rect x="13" y="300" width="298" height="112" rx="13" fill="#e0f1ff" stroke="#151a25" stroke-width="0"/>
+<text direction="ltr" x="162" y="338" text-anchor="middle" font-size="17" font-weight="600">Projet</text>
+<text direction="ltr" x="162" y="380" text-anchor="middle" font-size="20" font-weight="750">Tester une API de livres</text>
+</g>
+<g transform="translate(722 145)">
+<rect x="5" y="6" width="324" height="426" rx="18" fill="#151a25" stroke="#151a25" stroke-width="0"/>
+<rect x="0" y="0" width="324" height="426" rx="18" fill="#fffefa" stroke="#151a25" stroke-width="3"/>
+<path d="M0 159V18Q0 0 18 0H306Q324 0 324 18V159Z" fill="#78dabb" stroke="#151a25" stroke-width="3"/>
+<use href="#photos" transform="translate(162 65) scale(0.94) rotate(0)"/>
+<text direction="ltr" x="162" y="141" text-anchor="middle" font-size="26" font-weight="800">Automatisation</text>
+<use href="#spark" transform="translate(49 42) scale(0.76) rotate(0)"/>
+<use href="#spark" transform="translate(273 94) scale(0.55) rotate(0)"/>
+<path class="line" d="M33 199V255"/>
+<circle cx="33" cy="199" r="14" fill="#dcf8ed" stroke="#151a25" stroke-width="2"/>
+<text direction="ltr" x="33" y="205" text-anchor="middle" font-size="17" font-weight="700">1</text>
+<text direction="ltr" x="59" y="206" text-anchor="start" font-size="19" font-weight="500">Lire des noms de fichiers</text>
+<circle cx="33" cy="255" r="14" fill="#dcf8ed" stroke="#151a25" stroke-width="2"/>
+<text direction="ltr" x="33" y="261" text-anchor="middle" font-size="17" font-weight="700">2</text>
+<text direction="ltr" x="59" y="262" text-anchor="start" font-size="19" font-weight="500">Extraire les dates</text>
+<rect x="13" y="300" width="298" height="112" rx="13" fill="#dcf8ed" stroke="#151a25" stroke-width="0"/>
+<text direction="ltr" x="162" y="338" text-anchor="middle" font-size="17" font-weight="600">Projet</text>
+<text direction="ltr" x="162" y="380" text-anchor="middle" font-size="20" font-weight="750">Aperçu des dossiers photo</text>
+</g>
+</svg>
