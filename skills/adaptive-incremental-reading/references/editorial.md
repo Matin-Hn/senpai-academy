@@ -2,6 +2,9 @@
 
 Write for a technically literate Persian reader. Explain a decision through its consequence. Use a short, natural sentence when a literal translation would force the reader to decode it. Keep an example when it saves explanation. Give jargon a reason to appear. Keep one coherent example across levels when it illuminates successive layers of a concept.
 
+- Keep map labels short. In examples, name the actor, describe the change and show its consequence. Use the source's precise technical terms and explain them in context.
+- Read each sentence aloud once. If the subject or the scope of a condition is unclear, split it into two sentences. Check the final rendered prose after edits for duplicated words, dangling clauses, misplaced punctuation and competing verbs. Replace a vague comparison with a concrete difference in the two cases.
+
 - Maintain a term list across chapters. Keep industry expressions, identifiers, acronyms and API names in English, including Coupling, Cohesion, Trade-off, Architecture Characteristics and Dependency Injection. Preserve original spelling and casing in code. Do not substitute phonetic Persian spellings or attach Persian endings to English verbs.
 - Explain new concepts in Persian in context. Use ordinary Persian verbs and connectors. Leave generic language in Persian. Write «اگر پرداخت به پاسخ فوری سرویس دیگری نیاز داشته باشد، اختلال آن سرویس می‌تواند پرداخت را هم متوقف کند.» Avoid «وقتی سرویس را sync صدا می‌زنی، timeout می‌گیری.»
 - Replace «توزیع‌شده شدن یک لیست قیمت دارد» with concrete meaning such as «با جدا شدن سرویس‌ها، تأخیر شبکه و شکست ارتباط هم روی اجرای درخواست اثر می‌گذارند.» Preserve may, often, only if, exceptions, versions, units and scope. Check arithmetic. Do not silently fix a questionable figure in the source.
