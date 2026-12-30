@@ -1,4 +1,4 @@
 interface:
   display_name: "AIR — Adaptive Incremental Reading"
-  short_description: "مطالعهٔ لایه‌به‌لایهٔ کتاب‌های فنی به فارسی روان"
-  default_prompt: "با $adaptive-incremental-reading این کتاب را برای مطالعهٔ مستقل، به فارسی روان و با حفظ اصطلاحات انگلیسی آماده کن."
+  short_description: "نقشهٔ مفهومی و مطالعهٔ لایه‌ای کتاب‌های آموزشی فنی"
+  default_prompt: "با $adaptive-incremental-reading از این کتاب آموزشی فنی یک نسخهٔ فارسی با نقشهٔ مفهومی آغازین و اصطلاحات انگلیسی بساز."
