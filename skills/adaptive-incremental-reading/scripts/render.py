@@ -21,6 +21,34 @@ def fmt(s):
 def details(label,body,kind=''):
     return f'<details class="{kind}"><summary>{label}</summary>{body}</details>'
 
+def concept_map(spec, first):
+    """Link every first-level topic exactly once in the opening diagram."""
+    root=string(spec['root'])
+    insight=string(spec['insight'])
+    groups=spec['groups']
+    check(isinstance(groups,list) and groups,'Missing map groups')
+    check(isinstance(first,list) and first,'Empty level')
+    nodes={string(u['id']):u for u in first}
+    covered=set()
+    branches=[]
+    for group in groups:
+        label=string(group['title'])
+        members=group['units']
+        check(isinstance(members,list) and members,'Empty map branch')
+        links=[]
+        for uid in members:
+            uid=string(uid)
+            check(re.fullmatch('[a-z][a-z0-9-]*',uid) and uid in nodes and uid not in covered,
+                  'Unknown or repeated map unit '+uid)
+            covered.add(uid)
+            unit=nodes[uid]
+            links.append(f'<li><a href="#unit-{uid}">{fmt(unit["title"])}</a>'
+                         f'<small>{fmt(unit["delta"])}</small></li>')
+        branches.append('<li><strong dir="auto">'+escape(label)+'</strong><ul>'+''.join(links)+'</ul></li>')
+    check(covered==nodes.keys(),'Map must cover each first-level unit once')
+    return (f'<section class="map" aria-label="نقشهٔ مفهومی"><h2 id="level-1" dir="auto">{escape(root)}</h2>'
+            f'<p>{fmt(insight)}</p><ul class="tree">'+''.join(branches)+'</ul></section>')
+
 def block(b,root):
     if isinstance(b,str): return '<p>'+fmt(b)+'</p>'
     check(isinstance(b,dict) and len(b)==1,'Expected one block key')
@@ -53,13 +81,15 @@ def render(d,root):
     levels=d['levels']
     check(isinstance(levels,list) and levels,'Missing levels')
     title=fmt(d['title'])
+    overview=concept_map(d['map'],levels[0]['units']) if 'map' in d else ''
     nav,sections,refs,seen,known,units=[],[],[],set(),set(),{}
     for i,level in enumerate(levels,1):
         name=fmt(level['title'])
         check(isinstance(level['units'],list) and level['units'],'Empty level')
         nav.append(f'<a href="#level-{i}">{name}</a>')
         topics=set()
-        section=f'<section><h2 id="level-{i}">{name}</h2>'
+        mapped=bool(overview) and i==1
+        section='<section class="examples">' if mapped else f'<section><h2 id="level-{i}">{name}</h2>'
         for u in level['units']:
             uid=string(u['id'])
             check(re.fullmatch('[a-z][a-z0-9-]*',uid) and uid not in units,'Invalid/repeated unit '+uid)
@@ -74,7 +104,8 @@ def render(d,root):
             check(isinstance(u['source'],list) and u['source'],'Missing source for '+uid)
             refs.append('<li><strong>'+h+'</strong> — '+'، '.join(escape(string(x)) for x in u['source'])+'</li>')
             check(isinstance(u['blocks'],list) and u['blocks'],'Missing body '+uid)
-            section+=f'<article id="unit-{uid}" data-topic="{escape(topic)}"><h3>{h}</h3>'
+            section+=f'<article id="unit-{uid}" data-topic="{escape(topic)}">'
+            section+=f'<details><summary>{h}</summary>' if mapped else f'<h3>{h}</h3>'
             deps=[]
             for prev in u.get('requires',[]):
                 check(prev in units,'Missing or forward prerequisite '+prev)
@@ -90,15 +121,18 @@ def render(d,root):
                 section+=block(b,root)
             if u.get('extra'):
                 section+=details('توضیح تکمیلی هوش مصنوعی',''.join(block(b,root) for b in u['extra']),'extra')
-            section+='<footer hidden><button data-mark="read">خواندم</button><button data-mark="known">از قبل می‌دانستم</button><button data-mark="review">مرور بعدی</button></footer></article>'
+            section+='<footer hidden><button data-mark="read">خواندم</button><button data-mark="known">از قبل می‌دانستم</button><button data-mark="review">مرور بعدی</button></footer>'
+            section+=('</details>' if mapped else '')+'</article>'
             units[uid]=h
         sections.append(section+'</section>')
+    if overview:
+        sections[0]=details('مثال‌های کوتاه',sections[0],'first-level')
     end=''
     for x in d.get('companion',[]):
         end+=details(fmt(x['title']),''.join(block(b,root) for b in x['blocks']))
     end+=details('منابع و محدودهٔ مطالعه','<ol>'+''.join(refs)+'</ol>','sources')
     key=hashlib.sha256((d['title']+'|'+d['scope']+'|'+','.join(units)).encode()).hexdigest()[:24]
-    values=dict(TITLE=title,PLAIN=escape(d['title'].replace('`','')),KEY=key,SCOPE=fmt(d['scope']),NAV=''.join(nav),BODY=''.join(sections)+end)
+    values=dict(TITLE=title,PLAIN=escape(d['title'].replace('`','')),KEY=key,SCOPE=fmt(d['scope']),NAV=''.join(nav),MAP=overview,BODY=''.join(sections)+end)
     template=(Path(__file__).resolve().parents[1]/'assets'/'reader.html').read_text(encoding='utf8')
     return re.sub(r'@@([A-Z]+)@@',lambda m:values[m[1]],template)
 
