@@ -28,6 +28,39 @@ class ReadingEdition(unittest.TestCase):
         self.assertEqual([u["locator"] for u in units], ["lines 1–160", "lines 161–161"])
         self.assertIn("inspect visuals", units[1]["flags"])
 
+    def test_map_coverage_and_legacy_editions(self):
+        schema = (AIR / "references/edition.md").read_text(encoding="utf-8")
+        book = json.loads(schema.split("~~~json")[1].split("~~~")[0])
+        source = self.root / "book.json"
+        first = book["levels"][0]["units"]
+        first.append(dict(first[0], id="queue", topic="queue", title="`Queue`",
+                          delta="`Producer • Consumer`", blocks=["صف پیام را نگه می‌دارد."]))
+        group = book["map"]["groups"][0]
+        group["units"].append("queue")
+        group["title"] = "Messages & Events"
+        source.write_text(json.dumps(book), encoding="utf-8")
+        result = self.helper("render.py", source, "reader.html")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        html = (self.root / "reader.html").read_text(encoding="utf-8")
+        self.assertLess(html.index('class="tree"'), html.index('<article'))
+        self.assertIn('href="#unit-queue"', html)
+        self.assertIn('Messages &amp; Events', html)
+        self.assertIn('Producer • Consumer', html)
+        self.assertNotIn('id="copy-map"', html)
+        for ids in (["change"], ["change", "queue", "queue"], ["change", "missing"]):
+            group["units"] = ids
+            source.write_text(json.dumps(book), encoding="utf-8")
+            result = self.helper("render.py", source, "invalid.html")
+            self.assertNotEqual(result.returncode, 0)
+            self.assertFalse((self.root / "invalid.html").exists())
+        del book["map"]
+        source.write_text(json.dumps(book), encoding="utf-8")
+        result = self.helper("render.py", source, "legacy.html")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        html = (self.root / "legacy.html").read_text(encoding="utf-8")
+        self.assertIn('class="lead"', html)
+        self.assertNotIn('class="tree"', html)
+
     def test_reading_paths_and_invalid_prerequisite(self):
         schema = (AIR / "references/edition.md").read_text(encoding="utf-8")
         book = json.loads(schema.split("~~~json")[1].split("~~~")[0])
