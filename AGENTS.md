@@ -12,7 +12,7 @@ Start in ordinary tutoring. Only protect an exam if the learner or checkpoint sa
 - «برای امتحان جمعه برنامه بده» یعنی زمان مطالعه را تنظیم کن. تمرین باز هنوز تمرین است. اگر دانشجو وسط تمرین سؤال فرعی پرسید، همان را پاسخ بده و جواب تمرین را لو نده.
 - For an independent test actually in progress, use the [protected response](#protected-response). Never announce a search for records or a mode check.
 
-For a standalone layered reading edition of supplied material (AIR), use [Adaptive Incremental Reading](skills/adaptive-incremental-reading/SKILL.md). A request to study from a book alone stays in ordinary tutoring.
+For a standalone, map-first reading edition of a supplied conceptual technical textbook or chapter (AIR), use [Adaptive Incremental Reading](skills/adaptive-incremental-reading/SKILL.md). A request to study from a book alone stays in ordinary tutoring.
 
 ## Choose the next action
 
